@@ -168,8 +168,7 @@ export default function LandingPage() {
               </div>
             </div>
             
-            {/* Floating decoration */}
-            <div className="absolute -bottom-6 -right-6 h-24 w-24 bg-white rounded-2xl shadow-xl border border-slate-100 flex items-center justify-center p-4 animate-bounce duration-[3000ms]">
+            <div className="absolute -bottom-6 -right-6 h-24 w-24 bg-white rounded-2xl shadow-xl border border-slate-100 flex items-center justify-center p-4 animate-bounce">
                <CheckCircle2 size={40} className="text-green-500" />
             </div>
           </motion.div>
