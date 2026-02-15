@@ -3,8 +3,12 @@ import OpenAI from "openai";
 import { chatStorage } from "./storage";
 
 const openai = new OpenAI({
-  apiKey: process.env.AI_INTEGRATIONS_OPENAI_API_KEY,
-  baseURL: process.env.AI_INTEGRATIONS_OPENAI_BASE_URL,
+  apiKey: process.env.OPENROUTER_API_KEY || process.env.AI_INTEGRATIONS_OPENAI_API_KEY,
+  baseURL: process.env.OPENROUTER_API_KEY ? "https://openrouter.ai/api/v1" : process.env.AI_INTEGRATIONS_OPENAI_BASE_URL,
+  defaultHeaders: {
+    "HTTP-Referer": "https://replit.com",
+    "X-Title": "StudyAI",
+  },
 });
 
 export function registerChatRoutes(app: Express): void {
