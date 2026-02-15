@@ -48,10 +48,10 @@ export default function LandingPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="h-12 px-8 text-base shadow-xl shadow-primary/25" asChild>
-                <a href="/api/login">Start Learning for Free</a>
+                <a href="/api/login">Sign Up Now</a>
               </Button>
-              <Button size="lg" variant="outline" className="h-12 px-8 text-base bg-white">
-                View Demo
+              <Button size="lg" variant="outline" className="h-12 px-8 text-base bg-white" asChild>
+                <a href="/api/login">Log In</a>
               </Button>
             </div>
             <div className="mt-8 flex items-center gap-4 text-sm text-slate-500">

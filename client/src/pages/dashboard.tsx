@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
-import { FileText, Plus, Trash2, MessageSquare, Loader2, UploadCloud } from "lucide-react";
+import { FileText, Plus, Trash2, MessageSquare, Loader2, UploadCloud, Library } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { useState } from "react";
 import { useLocation } from "wouter";
